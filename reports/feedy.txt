@@ -1,0 +1,41 @@
+Aktualizované: 26.12.2026 20:01
+
+obchod | stav | zdroj | položiek vo feede | produktov na webe | posledné stiahnutie
+Coffeein.sk | live | fresh | 374 | 210 | 26.12.2026 20:01
+MilenialCafe.sk | live | fresh | 26 | 26 | 26.12.2026 20:01
+Klarstein.sk | live | fresh | 4845 | 39 | 26.12.2026 20:01
+4Home.sk | live | fresh | 9271 | 30 | 26.12.2026 20:01
+Tchibo.sk | live | fresh | 24763 | 271 | 26.12.2026 20:01
+
+Spolu na webe: 576
+Obrázky uložené u nás (Tchibo.sk): 271 z 271, z toho nových 0, spolu 4.0 MB
+Archív: 4 skončených akcií (stránka ostáva 30 dní), 1 presmerovaní zo starých adries
+Štatistika: zdroj live, produktov s prechodmi 13, s predajmi 0
+
+=== PODKATEGÓRIE ===
+Kávovary: 53
+  Automatické kávovary: 7
+  Kapsulové kávovary: 7
+  Pákové kávovary: 29
+  Prekvapkávacie kávovary: 9
+  Ostatné kávovary: 1
+Káva: 315
+  Degustačné sady: 18
+  Instantná káva: 9
+  Kapsuly: 77
+  Zrnková a mletá káva: 204
+  Ostatná káva: 7
+Ručná príprava: 46
+  Cold brew: 3
+  Drippery a ručné filtre: 6
+  French press: 13
+  Moka kanvičky: 4
+  Ostatná ručná príprava: 20
+Príslušenstvo: 162
+  Baristické pomôcky: 49
+  Čistenie a odvápnenie: 4
+  Mlynčeky: 22
+  Napeňovače a kanvičky na mlieko: 15
+  Skladovanie kávy: 8
+  Šálky a hrnčeky: 50
+  Ostatné príslušenstvo: 14
