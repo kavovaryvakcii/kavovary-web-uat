@@ -1,0 +1,51 @@
+{
+ "generatedAt": "2027-01-02T18:33:08.941Z",
+ "total": 571,
+ "shops": [
+  {
+   "shop": "Coffeein.sk",
+   "status": "live",
+   "ok": true,
+   "fetchedAt": "2027-01-02T18:33:08.941Z",
+   "source": "fresh",
+   "items": 374,
+   "products": 207
+  },
+  {
+   "shop": "MilenialCafe.sk",
+   "status": "live",
+   "ok": true,
+   "fetchedAt": "2027-01-02T18:33:08.941Z",
+   "source": "fresh",
+   "items": 26,
+   "products": 26
+  },
+  {
+   "shop": "Klarstein.sk",
+   "status": "live",
+   "ok": true,
+   "fetchedAt": "2027-01-02T18:33:08.941Z",
+   "source": "fresh",
+   "items": 4843,
+   "products": 39
+  },
+  {
+   "shop": "4Home.sk",
+   "status": "live",
+   "ok": true,
+   "fetchedAt": "2027-01-02T18:33:08.941Z",
+   "source": "fresh",
+   "items": 9165,
+   "products": 32
+  },
+  {
+   "shop": "Tchibo.sk",
+   "status": "live",
+   "ok": true,
+   "fetchedAt": "2027-01-02T18:33:08.941Z",
+   "source": "fresh",
+   "items": 23667,
+   "products": 267
+  }
+ ]
+}

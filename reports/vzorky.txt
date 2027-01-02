@@ -1,0 +1,3 @@
+Prvé 2 položky z feedov so status test (na kontrolu, či sa polia čítajú správne)
+
+(žiadny obchod v teste)
